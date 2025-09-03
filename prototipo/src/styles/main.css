@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap');
+
+body {
+    margin: 0;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    display: block;
+    font-family: 'Comic Neue', cursive, sans-serif;
+    background: #00da33; /* Verde suave */
+}
+
+.container {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw;
+    height: 100vh;
+    min-width: unset;
+    min-height: unset;
+    background: #00da33; /* Verde suave */
+}
+
+.section {
+    position: absolute;
+    width: 50vw;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    color: #fff;
+    cursor: pointer;
+    border: 2px solid #fff;
+    box-sizing: border-box;
+    transition: filter 0.2s;
+}
+
+/* Colores para la pantalla principal */
+#section1 { /* Arriba izquierda */
+    top: 0; left: 0;
+    background: #e74c3c; /* Rojo */
+}
+#section2 { /* Arriba derecha */
+    top: 0; right: 0;
+    background: #3498db; /* Azul */
+}
+#section3 { /* Abajo izquierda */
+    bottom: 0; left: 0;
+    background: #27ae60; /* Verde */
+}
+#section4 { /* Abajo derecha */
+    bottom: 0; right: 0;
+    background: #f1c40f; /* Amarillo */
+}
+
+/* Colores para la pantalla de materias básicas */
+#math {
+    top: 0; left: 0;
+    background: #8e44ad; /* Morado para matemáticas */
+}
+#language {
+    top: 0; right: 0;
+    background: #e67e22; /* Naranja para lenguaje */
+}
+#biology {
+    bottom: 0; left: 0;
+    background: #16a085; /* Verde azulado para biología */
+}
+#economy {
+    bottom: 0; right: 0;
+    background: #f39c12; /* Amarillo oscuro para economía */
+}
+
+.section:hover {
+    filter: brightness(0.85);
+}
